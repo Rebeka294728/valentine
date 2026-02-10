@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffeef2;
+    font-family: "Arial", sans-serif;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #d6336c;
+}
+
+button {
+    padding: 12px 24px;
+    margin: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+#yesBtn {
+    background: #e91e63;
+}
+
+#noBtn {
+    background: #777;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #d6336c;
+}
